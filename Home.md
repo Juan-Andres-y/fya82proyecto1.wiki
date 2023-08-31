@@ -1,4 +1,4 @@
-Juan Andrés Fonnegra Ramírez
+Juan Andrés Fonnegra Ramírez-(Líder)
 
 Logo
 
