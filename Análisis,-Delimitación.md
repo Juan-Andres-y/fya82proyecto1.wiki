@@ -16,3 +16,5 @@ Con miles de patentes registradas año tras año, la empresa reivindica su lider
 
 Durante los últimos 132 años, las innovaciones presentadas por Mercedes-Benz se han constituido sobre este logro, donde la seguridad, confort, eficiencia y confianza son sus pilares. Con los desarrollos actuales en las áreas como: la conducción autónoma, los vehículos conectados de forma inteligente y la movilidad eléctrica, Mercedes-Benz representa el pasado, el presente y el futuro del automóvil.
 
+
+![Carro Aire](https://github.com/Juan-Andres-y/fya82proyecto1/blob/main/Foto-1.-132-aos-de-la-creacin-del-automvil.jpg)
