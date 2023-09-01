@@ -7,4 +7,5 @@ MATERIALES
 1 (UNO):Una botella de plástico reutilizable
 2 (DOS):4 (CUATRO)Tapas de plástico reutilizable
 3 (TRES):3(TRE):Pitillos reutilizables de plásticos
-4 (CUATRO):1(UNO)Palo de brocheta
+4 (CUATRO):1(UNO):Palo de brocheta
+5 (CINCO):1(UNO):Bomba
